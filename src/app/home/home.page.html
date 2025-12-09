@@ -1,20 +1,19 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
     <ion-title>
-      Blank
+      Laboratorio Ionic – Web Components
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
+  <h2>Integración de Web Components en Ionic</h2>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <!-- Aquí usamos nuestro Custom Element -->
+  <hello-anderson mensaje="Este componente usa Custom Elements, Shadow DOM, ES Modules y HTML Templates."></hello-anderson>
+
+
+  <p>
+    El contador de clicks funciona dentro del Shadow DOM y no afecta al resto de la página.
+  </p>
 </ion-content>
